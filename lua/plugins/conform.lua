@@ -5,6 +5,7 @@ return {
     formatters_by_ft = {
       ["javascript"] = { "prettier" },
       ["javascriptreact"] = { "prettier" },
+      ["json"] = { "jq" },
       ["typescript"] = { "prettier" },
       ["typescriptreact"] = { "prettier" },
       ["python"] = { "ruff_organize_imports", "ruff_format" },
