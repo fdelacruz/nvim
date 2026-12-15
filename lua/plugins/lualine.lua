@@ -113,7 +113,11 @@ return {
         lualine_a = { mode },
         lualine_b = { "branch" },
         lualine_c = {
-          Util.lualine.root_dir(),
+          vim.tbl_extend("force", Util.lualine.root_dir(), {
+            cond = function()
+              return vim.o.columns > 101
+            end,
+          }),
           {
             "diagnostics",
             symbols = {
